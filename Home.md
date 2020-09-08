@@ -1,4 +1,9 @@
 # Info
+
+loss: 시스템 자체에서 잠재적으로 발생 가능한 위험
+hazard: loss의 원인이 되는 요인들
+constraint: loss를 방지하기 위한 사항들 (<-> hazard)
+
 ts, fsm, sdt 각각을 variable로 생각. 얘네들은 무조건 들어감. 그에 들어가는 input들을 거르거나 간략화 해야함. 
 
 NuSCR에서 컨트롤러가 정하는 output 이 control action (f_LO_SGI_LEVEL_Trip_Out, f_LO_SGI_LEVEL_PTrip_Out)

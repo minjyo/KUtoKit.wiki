@@ -48,7 +48,8 @@ Causal factor/scenario의 2가지 유형 : 도출 과정에 따라 구분
 > ※ Causal factor/scenario는 UCA가 [index]로 덧붙여져 있어 traceability를 보장할 수 있어야 함
 
 ## 결론
-Causal factor/scenario -> UCA -> Hazard -> loss 순서대로 되짚어가며 최종적으로 loss를 줄이기 위해 어떤 safety constraint가 필요한지 분석
+* Causal factor/scenario -> UCA -> Hazard -> loss
+* 최종적으로 loss를 줄이기 위해 어떤 safety constraint가 필요한지 분석
 
 
 

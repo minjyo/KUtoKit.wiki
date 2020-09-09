@@ -49,3 +49,14 @@ Causal factor/scenario의 2가지 유형 : 도출 과정에 따라 구분
 
 ## 결론
 Causal factor/scenario -> UCA -> Hazard -> loss 순서대로 되짚어가며 최종적으로 loss를 줄이기 위해 어떤 safety constraint가 필요한지 분석
+
+
+
+# KUtoKit에서 지원해야 하는 기능
+1. loss, hazard, safety constraint를 사용자가 분석한 후 입력할 수 있고, indexing할 수 있도록 지원
+2. control structure를 그릴 수 있는 editor 지원
+3. controller에 process model을 추가할 수 있도록 지원 : NuSCR로 작성한 requirement 문서 import 가능
+4. context table을 작성할 수 있도록 지원 : MCS import 가능
+> MCS : Minimal Cut Set. NuSCR로 작성한 requirement 문서를 NuFTA를 통해 backward analysis한 결과물
+5. UCA table을 작성할 수 있도록 지원 : context 포함
+6. (가능하다면) causal factor/scenario를 작성할 수 있고, indexing할 수 있도록 지원
